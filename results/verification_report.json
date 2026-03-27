@@ -1,0 +1,35 @@
+{
+  "required_files_present": true,
+  "missing_files": [],
+  "row_counts": {
+    "liteapps_unified_500_pairs.csv": 500,
+    "ui_retention_unified_500_pairs.csv": 500,
+    "component_stats_unified_500_pairs.csv": 500,
+    "detection_outcomes_unified_500_pairs.csv": 500,
+    "statistical_test_inputs_unified_500_pairs.csv": 500
+  },
+  "unique_pair_counts": {
+    "liteapps_unified_500_pairs.csv": 500,
+    "ui_retention_unified_500_pairs.csv": 500,
+    "component_stats_unified_500_pairs.csv": 500,
+    "detection_outcomes_unified_500_pairs.csv": 500,
+    "statistical_test_inputs_unified_500_pairs.csv": 500
+  },
+  "pair_set_consistency": {
+    "ui_retention_matches_master": true,
+    "component_stats_matches_master": true,
+    "detection_matches_master": true,
+    "statistical_inputs_matches_master": true
+  },
+  "summary_checks": {
+    "unified_selection_pairs": 500,
+    "figure8_pairs": 500,
+    "statistical_test_master_pair_count": 500,
+    "statistical_test_count": 14
+  },
+  "anonymity": {
+    "findings": [],
+    "finding_count": 0
+  },
+  "ok": true
+}

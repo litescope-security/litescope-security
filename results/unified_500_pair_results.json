@@ -1,0 +1,128 @@
+{
+  "selection": {
+    "source": "shared intersection of Figure 3, Table 3, Table 4, and supplemented Figure 8 after merging two real rerun results",
+    "shared_pairs_available": 501,
+    "selected_pairs": 500,
+    "manual_rerun_updates_used": [
+      "me.bluemail.lite",
+      "com.astragon.cs2016"
+    ],
+    "selection_rule": "first 500 pairs from the verified 501-pair shared intersection"
+  },
+  "paths": {
+    "pairs_csv": "data/liteapps_unified_500_pairs.csv",
+    "ui_retention_csv": "data/ui_retention_unified_500_pairs.csv",
+    "component_stats_csv": "data/component_stats_unified_500_pairs.csv",
+    "detection_outcomes_csv": "data/detection_outcomes_unified_500_pairs.csv",
+    "statistical_test_inputs_csv": "data/statistical_test_inputs_unified_500_pairs.csv"
+  },
+  "figure3_ui_retention": {
+    "analyzed_pairs": 500,
+    "mean_retention_ratio": 0.5478313993298506,
+    "median_retention_ratio": 0.572423581370239,
+    "pairs_ge_50pct": 275,
+    "pairs_ge_50pct_pct": 55.00000000000001,
+    "pairs_le_10pct": 96,
+    "pairs_le_10pct_pct": 19.2,
+    "pairs_ge_90pct": 143,
+    "pairs_ge_90pct_pct": 28.599999999999998
+  },
+  "table3_component_retention": {
+    "activities": {
+      "mean_pct": 59.59602782869956,
+      "median_pct": 66.66666666666666,
+      "unchanged_pct": 31.12449799196787,
+      "analyzed_pairs": 498
+    },
+    "services": {
+      "mean_pct": 54.51457231565483,
+      "median_pct": 60.0,
+      "unchanged_pct": 30.791788856304986,
+      "analyzed_pairs": 341
+    },
+    "receivers": {
+      "mean_pct": 52.46466377854494,
+      "median_pct": 50.0,
+      "unchanged_pct": 31.195335276967928,
+      "analyzed_pairs": 343
+    },
+    "providers": {
+      "mean_pct": 56.248668549688915,
+      "median_pct": 57.738095238095234,
+      "unchanged_pct": 35.32934131736527,
+      "analyzed_pairs": 334
+    },
+    "overall": {
+      "mean_pct": 58.19815145961111,
+      "median_pct": 61.572802197802204,
+      "unchanged_pct": 23.895582329317268,
+      "analyzed_pairs": 498
+    }
+  },
+  "table4_attack_surface": {
+    "activities": {
+      "lite_mean": 5.6,
+      "full_mean": 7.866,
+      "ratio_pct": 71.19247393846936,
+      "analyzed_pairs": 500
+    },
+    "services": {
+      "lite_mean": 2.466,
+      "full_mean": 2.704,
+      "ratio_pct": 91.19822485207101,
+      "analyzed_pairs": 500
+    },
+    "receivers": {
+      "lite_mean": 2.352,
+      "full_mean": 2.638,
+      "ratio_pct": 89.15845337376801,
+      "analyzed_pairs": 500
+    },
+    "providers": {
+      "lite_mean": 1.17,
+      "full_mean": 1.352,
+      "ratio_pct": 86.53846153846153,
+      "analyzed_pairs": 500
+    }
+  },
+  "figure8_detection_outcomes": {
+    "cohort_pairs": 500,
+    "per_side_known_subset": {
+      "lite": {
+        "known_adware": 500,
+        "malware_known": 164,
+        "adware_known": 175,
+        "benign_known": 161,
+        "unknown_adware": 0,
+        "malware_known_pct": 32.800000000000004,
+        "adware_known_pct": 35.0,
+        "benign_known_pct": 32.2
+      },
+      "full": {
+        "known_adware": 500,
+        "malware_known": 157,
+        "adware_known": 138,
+        "benign_known": 205,
+        "unknown_adware": 0,
+        "malware_known_pct": 31.4,
+        "adware_known_pct": 27.6,
+        "benign_known_pct": 41.0
+      }
+    },
+    "paired_known_subset": {
+      "pairs": 500,
+      "lite_malware": 164,
+      "lite_adware": 175,
+      "lite_benign": 161,
+      "full_malware": 157,
+      "full_adware": 138,
+      "full_benign": 205,
+      "lite_malware_pct": 32.800000000000004,
+      "lite_adware_pct": 35.0,
+      "lite_benign_pct": 32.2,
+      "full_malware_pct": 31.4,
+      "full_adware_pct": 27.6,
+      "full_benign_pct": 41.0
+    }
+  }
+}
